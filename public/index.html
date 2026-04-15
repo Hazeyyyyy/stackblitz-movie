@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Catalog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Movie Catalog System</h1>
+
+    <input id="searchInput" placeholder="Search movie..." />
+    <button onclick="searchMovie()">Search</button>
+
+    <button onclick="loadMovies()">Load Movies</button>
+
+    <div id="output"></div>
+
+    <h2>Add Movie</h2>
+    <input id="title" placeholder="Title" />
+    <input id="genre" placeholder="Genre" />
+    <input id="rating" placeholder="Rating" />
+    <button onclick="addMovie()">Add</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
